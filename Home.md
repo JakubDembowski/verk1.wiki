@@ -5,4 +5,5 @@
    Eftir boxið bjó ég til lok fyrir það sem að tók smá tíma til að fatta hvernig lokið átti að virka.
    https://github.com/JakubDembowski/verk1/blob/master/3d2.png
 
-3. 
+3. Mælingar á bæði boxi og lokinu
+   https://github.com/JakubDembowski/verk1/blob/master/3d3.png
