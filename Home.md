@@ -6,4 +6,4 @@
    https://github.com/JakubDembowski/verk1/blob/master/3d2.png
 
 3. Mælingar á bæði boxi og lokinu
-   https://github.com/JakubDembowski/verk1/blob/master/3d3.png
+   ![](https://github.com/JakubDembowski/verk1/blob/master/3d3.png)
