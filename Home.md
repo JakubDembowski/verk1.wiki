@@ -7,3 +7,7 @@
 
 3. Mælingar á bæði boxi og lokinu
    ![](https://github.com/JakubDembowski/verk1/blob/master/3d3.png)
+   Það tók mig smá tíma að búa til lokið sjálft. Fyrst var það of lítið, og svo of stórt, tundum of langt og stundum of
+   stutt. En í lokin þá komst ég að þessu.
+
+4. 
